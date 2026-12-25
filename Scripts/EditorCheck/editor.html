@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; form-action 'none'">
+<title>Dictator • disposable composer</title>
+<style>
+body {font:15px -apple-system, sans-serif; margin:24px; background:#f3f5f9; color:#182238}
+#editor {background:white; border:1px solid #8ca1bc; padding:14px; border-radius:12px; min-height:106px; white-space:pre-wrap}
+button {font:inherit; background:#174d67; color:white; border:0; padding:7px 12px; border-radius:8px}
+h1 {font-size:19px; font-weight:600} #actions {display:flex; flex-wrap:wrap; gap:6px; margin:14px 0}
+p {margin:8px 0} #receipt {font:13px ui-monospace, monospace}
+</style></head>
+<body><h1>Offline Electron editor check</h1>
+<p>Only the test editor receives public text. No microphone, draft access or network.</p>
+<div id="editor" role="textbox" aria-label="Test composer" aria-multiline="true" contenteditable="true" autofocus></div>
+<div id="actions">
+<button id="speech">Speech replay</button>
+<button id="phrase">Insert sentence</button>
+<button id="multiline">Unicode and lines</button>
+<button id="scratch">Scratch</button>
+<button id="undo">Undo</button>
+<button id="comma">Comma</button>
+<button id="paragraph">New paragraph</button>
+<button id="delay">Delay 2s</button>
+<button id="clear">Clear test</button>
+</div>
+<p id="status">Ready</p>
+<p id="receipt">Awaiting input</p>
+<script src="renderer.js"></script></body></html>

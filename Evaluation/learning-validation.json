@@ -1,0 +1,20 @@
+[
+  {"raw":"Please tell Jonathon about the test.","expected":"Please tell Jonathan about the test.","kind":"manual"},
+  {"raw":"Our group uses Birch Dock.","expected":"Our group uses BirchDock.","kind":"manual"},
+  {"raw":"My professor works at Wisconsin Madison.","expected":"My professor works at UW–Madison.","kind":"manual"},
+  {"raw":"Honestly it looks good.","expected":"Honestly, it looks good.","kind":"manual"},
+  {"raw":"I really appreciate it.","expected":"I really appreciate it","kind":"manual","profile":"messaging","bundle":"example.chat"},
+  {"raw":"Review this X M V library for me.","expected":"Review this XMV library for me.","kind":"autonomous"},
+  {"raw":"Start the call at 6 PM on second thought 7 PM.","expected":"Start the call at 7 PM.","kind":"autonomous"},
+  {"raw":"To begin test the service next check the logs and to finish send an update.","expected":"1. Test the service.\n2. Check the logs.\n3. Send an update.","kind":"autonomous"},
+  {"raw":"That was awesome I had no clue.","expected":"That was awesome, I had no clue.","kind":"autonomous","profile":"messaging","bundle":"example.social"},
+  {"raw":"Please bring the invoices bring the invoices today.","expected":"Please bring the invoices today.","kind":"autonomous"},
+  {"raw":"They asked for a better understanding of contacts.","expected":"They asked for a better understanding of context.","kind":"manual"},
+  {"raw":"I saved my contacts."},
+  {"raw":"Please keep X M V separate."},
+  {"raw":"I loved it.","expected":"I loved it.","kind":"control","profile":"messaging","bundle":"example.other"},
+  {"raw":"Give the package to Finnigan."},
+  {"raw":"She needs to speak with Katelyn.","expected":"She needs to speak with Kaitlyn.","kind":"drift"},
+  {"raw":"There is no date on the calendar."},
+  {"raw":"We spent the afternoon in Wisconsin Madison."}
+]

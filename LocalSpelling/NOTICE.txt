@@ -1,0 +1,11 @@
+Dictator personal spelling comparison
+
+Qwen3-0.6B by the Qwen team, quantized by mlx-community
+https://huggingface.co/mlx-community/Qwen3-0.6B-4bit/tree/73e3e38d981303bc594367cd910ea6eb48349da8
+The checkpoint is unchanged. The byte-pair table is compiled from the accompanying tokenizer.
+See Apache-2.0 for the license.
+
+MLX and MLX Metal 0.33.0 by Apple Inc.
+See MLX-LICENSE and MLX-Metal-LICENSE for notices.
+
+This local program evaluates the likelihood of two literal spellings at their first differing token. The checkpoint is loaded only when requested. No neural network weights are updated.

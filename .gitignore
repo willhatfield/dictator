@@ -1,0 +1,28 @@
+.build/
+.swiftpm/
+.bench/
+*.app/
+.DS_Store
+__pycache__/
+
+# Locally signed archives, app data and developer credentials
+/Releases/
+*.dmg
+*.pkg
+*.safetensors
+*.mlmodelc/
+*.sqlite*
+*.xcuserstate
+xcuserdata/
+.env
+.env.*
+*.p12
+*.p8
+*.mobileprovision
+*.pem
+*.key
+
+# Generated local reports may contain machine-specific measurements.
+/Evaluation/Results/
+/Evaluation/Browser/
+/Evaluation/Report.html

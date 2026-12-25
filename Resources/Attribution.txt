@@ -1,0 +1,24 @@
+Dictator timing test
+
+reference.wav is the unmodified LibriSpeech utterance 1272-128104-0001.
+Vassil Panayotov, Guoguo Chen, Daniel Povey and Sanjeev Khudanpur
+https://www.openslr.org/12
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Distributed via FluidAudio v0.18.8 as quilter-possessive.wav
+https://github.com/FluidInference/FluidAudio/tree/v0.18.8/Tests/FluidAudioTests/ASR/Parakeet/SlidingWindow/Fixtures/Vocabulary
+
+Speech and voice activity models installed separately
+
+Parakeet TDT 0.6B v3 by NVIDIA. Core ML conversion by FluidInference.
+https://huggingface.co/FluidInference/parakeet-tdt-0.6b-v3-coreml/tree/7dd20fe6b1797d35f5e3307e8b1732d9a178edfe
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Silero VAD v6.2.1 by the Silero Team. Core ML conversion by FluidInference.
+https://huggingface.co/FluidInference/silero-vad-coreml/tree/b419383c55c110e2c9271fa6ee0ea83d03c70d96
+MIT License
+https://github.com/snakers4/silero-vad/blob/master/LICENSE
+
+Dictator uses the downloaded Core ML models without modifying their weights.
